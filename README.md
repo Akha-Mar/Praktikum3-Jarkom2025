@@ -26,8 +26,7 @@ https://drive.google.com/file/d/1uBne4X4fd-a-efnvEOplWbX8wRjKCn1L/view?usp=shari
 
 - Screenshot
 
-<img width="895" height="688" alt="Screenshot 2025-12-26 163554" src="https://github.com/user-attachments/assets/58592d2a-cfea-4ebf-9c01-8082b0aa2023" />
-
+<img width="895" height="688" alt="Screenshot 2025-12-26 163554" src="https://github.com/user-attachments/assets/be577ed8-01c8-4402-9b04-ade75d94916f" />
 
 - Explanation
 
@@ -329,8 +328,6 @@ https://drive.google.com/file/d/1uBne4X4fd-a-efnvEOplWbX8wRjKCn1L/view?usp=shari
 
 - Screenshot
 
-  ![pic](/images/3.png)
-
 - Explanation
 
   In order to complete this task, we need to add a subdomain to each of the required servers, which in this case is Lune and Sciel. We can do that by adding this line to each zone configuration file (`/etc/bind/zones/db.lune33.com` and `/etc/bind/zones/db.sciel33.com`). Quick note that this is done within **Renoir**.
@@ -386,8 +383,6 @@ https://drive.google.com/file/d/1uBne4X4fd-a-efnvEOplWbX8wRjKCn1L/view?usp=shari
 **Answer:**
 
 - Screenshot
-
-  ![pic](/images/4.png)
 
 - Explanation
 
@@ -453,11 +448,6 @@ https://drive.google.com/file/d/1uBne4X4fd-a-efnvEOplWbX8wRjKCn1L/view?usp=shari
 
 - Screenshot
 
-  Observe the `<title>` on each screenshot.
-  - Lune ![pic](/images/5_lune.png)
-  - Sciel ![pic](/images/5_sciel.png)
-  - Gustave ![pic](/images/5_gustave.png)
-
 - Explanation
 
   Deploying websites onto the three web servers can be done using nginx. We can start off by downloading nginx on each web server. The steps are exactly the same, the only difference here is only the page we are going to deploy.
@@ -465,7 +455,7 @@ https://drive.google.com/file/d/1uBne4X4fd-a-efnvEOplWbX8wRjKCn1L/view?usp=shari
   apt update && apt install nginx -y
   service nginx start
   ```
-  Afterwards, we can download the html files provided in this [drive link](). I first retrieve the download link for each file (Note: The download link displayed on google drive's website and the actual download link is different, so make sure you get the direct download link. Additional note: the download link has a timeout and will cease to work after a certain amount of time).
+  Afterwards, we can download the html files. I first retrieve the download link for each file.
   ```md
   curl -o /var/www/html/index.nginx-debian.html <url>
   ``` 
@@ -501,8 +491,6 @@ https://drive.google.com/file/d/1uBne4X4fd-a-efnvEOplWbX8wRjKCn1L/view?usp=shari
 
 - Screenshot
 
-  ![pic](/images/6.png)
-
 - Explanation
 
   We need to define two types of custom logs. For that, we need to define the log path within `/etc/nginx/sites-available/default` for each web server.
@@ -533,9 +521,6 @@ Modify the Nginx configuration so that Gustave’s profile page can only be acce
 
 - Screenshot
 
-  * Port 8080 ![pic](/images/7_8080.png)
-  * Port 8888 ![pic](/images/7_8888.png)
-
 - Explanation
 
   We are going to limit the access towards Gustave's website. To do this, we need to make changes towards their `/etc/nginx/sites-available/default` file. Comment out the initial listen port and add our own ones.
@@ -564,10 +549,6 @@ Each node should serve the information page on a different port:_
 **Answer:**
 
 - Screenshot
-
-  * Lune ![pic](/images/8_lune.png)
-  * Sciel ![pic](/images/8_sciel.png)
-  * Gustave ![pic](/images/8_gustave.png)
 
 - Explanation
 
@@ -611,12 +592,6 @@ Configure Alicia’s reverse proxy (Nginx) to forward requests to the correct we
 **Answer:**
 
 - Screenshot
-
-  * Lune ![pic](/images/9_lune.png)
-  * Sciel ![pic](/images/9_sciel.png)
-  * Gustave ![pic](/images/9_gustave.png)
-  * Landing ![pic](/images/9_landing.png)
-  * Random Directory ![pic](/images/9_notfound.png)
 
 - Explanation
 
@@ -710,8 +685,6 @@ Ensure that only the information page is included in the load-balancing configur
 **Answer:**
 
 - Screenshot
-
-  ![pic](/images/10.png)
 
 - Explanation
 
