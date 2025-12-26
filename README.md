@@ -7,11 +7,12 @@
 
 ## Put your topology config image here!
 
-![topology](/images/topology.png)
+<img width="895" height="688" alt="image" src="https://github.com/user-attachments/assets/c7a80ee2-9ade-462f-b4d6-dd618beadd74" />
+
 
 ## Put your GNS3 Project file here!
 
-[Google Drive Download Link](https://drive.google.com/file/d/1x6fze-DanDhRmMa4xF11GOwKvDPSwxKf/view?usp=sharing)
+https://drive.google.com/file/d/1uBne4X4fd-a-efnvEOplWbX8wRjKCn1L/view?usp=sharing
 
 <br>
 
@@ -25,7 +26,8 @@
 
 - Screenshot
 
-  ![1](/images/1.png)
+<img width="895" height="688" alt="Screenshot 2025-12-26 163554" src="https://github.com/user-attachments/assets/58592d2a-cfea-4ebf-9c01-8082b0aa2023" />
+
 
 - Explanation
 
@@ -169,8 +171,6 @@
 **Answer:**
 
 - Screenshot
-
-  ![pic](/images/2.png)
 
 - Explanation
 
